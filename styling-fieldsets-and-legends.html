@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Styling Fieldsets and Legends</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#d8d3d0;
+    padding:50px;
+}
+
+fieldset{
+    width:350px;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    padding:20px;
+    text-align:right;
+    background:#fff;
+    margin:auto;
+}
+
+legend{
+    background-color:#efefef;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    padding:10px 20px;
+    text-align:left;
+    text-transform:uppercase;
+    font-weight:bold;
+}
+
+label{
+    float:left;
+    width:80px;
+    margin-top:10px;
+}
+
+input{
+    width:240px;
+    padding:8px;
+    margin-top:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#7a6652;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5e4d3d;
+}
+</style>
+
+</head>
+<body>
+
+<fieldset>
+    <legend>Newsletter</legend>
+
+    <label>Name:</label>
+    <input type="text"><br>
+
+    <label>Email:</label>
+    <input type="email"><br>
+
+    <button>Subscribe</button>
+</fieldset>
+
+</body>
+</html>
